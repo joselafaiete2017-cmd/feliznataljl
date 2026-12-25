@@ -64,7 +64,7 @@ window.CONVITES = {
     assinatura: "JL"
   },
   "10": {
-    destinatario: "Mensagem geral",
+    destinatario: "",
     saudacao: "Boa Noite ",
     mensagemPrincipal: `Neste Natal, quero deixar algumas palavras de carinho e desejar que a paz de Nosso Senhor Jesus Cristo esteja presente em sua vida e em seu lar.\n\nTalvez ao longo deste ano a gente tenha conversado muito, pouco ou até mesmo quase nada, mas acredito que cada pessoa que passa pela nossa vida deixa um pouquinho de si. E, de alguma maneira, cada um de vocês faz parte da minha história.\n\nQue neste Natal possamos olhar para o verdadeiro sentido dessa celebração: o nascimento de Jesus Cristo, nosso Salvador. Que nunca nos falte fé para continuar, esperança para recomeçar e amor para fazer o bem, mesmo quando a caminhada parecer difícil.\n\nQue Deus visite cada lar, conforte os corações que estão sofrendo, fortaleça aqueles que estão enfrentando batalhas silenciosas e abençoe abundantemente cada família.\n\nQue Nossa Senhora interceda por todos nós e nos ensine a acolher Jesus em nossos corações, assim como ela o acolheu.\n\nDesejo, de coração, que o próximo ano seja repleto de saúde, paz, conquistas e, acima de tudo, da presença de Deus. E que nunca nos esqueçamos de agradecer pelas pequenas e grandes graças que recebemos.`,
     mensagemFinal: "Um santo e feliz Natal! Que o Menino Jesus abençoe você e toda a sua família.\n\nCom carinho,",
