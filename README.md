@@ -1,6 +1,6 @@
 # Convites de Natal — JL
 
-Site estático em HTML, CSS e JavaScript, sem dependências externas. O projeto fica na pasta `carta-de-natal-jl/`; o fluxo do GitHub Pages publica o conteúdo dessa pasta sem mover os arquivos. Não há música ou arquivos de áudio neste projeto.
+Site estático em HTML, CSS e JavaScript, sem dependências externas. O site fica na raiz do repositório para publicação pelo GitHub Pages. Não há música ou arquivos de áudio neste projeto.
 
 ## Convites
 
@@ -31,16 +31,15 @@ Não altere o formato das chaves nem remova vírgulas entre os campos. A separa�
 
 ## Testar localmente
 
-Abra `index.html` em um navegador ou use um servidor estático na pasta `carta-de-natal-jl/`. Teste os dez parâmetros `?carta=01` até `?carta=10` e confira o console do navegador.
+Abra `index.html` em um navegador ou inicie um servidor estático na raiz do repositório. Teste os dez parâmetros `?carta=01` até `?carta=10` e confira o console do navegador.
 
 ## Publicar no GitHub Pages
 
-O workflow `../.github/workflows/pages.yml` publica somente a pasta do site e só é executado quando acionado manualmente:
+O conteúdo é publicado diretamente da branch `main`, pasta `/(root)`:
 
-1. No repositório, abra **Settings → Pages** e selecione **GitHub Actions** como origem do build.
-2. Envie os arquivos deste projeto para o GitHub quando estiver pronto.
-3. Em **Actions**, execute manualmente o workflow **Publicar site no GitHub Pages**.
-4. Aguarde a conclusão e use o endereço apresentado pelo GitHub Pages.
+1. Em **Settings → Pages**, selecione **Deploy from a branch**.
+2. Escolha a branch `main` e a pasta `/(root)`, depois salve.
+3. Aguarde a conclusão da publicação do GitHub Pages.
 
 O endereço esperado para este repositório é `https://joselafaiete2017-cmd.github.io/feliznataljl/`. Cada link de convite é esse endereço seguido do respectivo parâmetro:
 
@@ -57,4 +56,4 @@ O endereço esperado para este repositório é `https://joselafaiete2017-cmd.git
 | `09` | <https://joselafaiete2017-cmd.github.io/feliznataljl/?carta=09> |
 | `10` | <https://joselafaiete2017-cmd.github.io/feliznataljl/?carta=10> |
 
-Esses endereços só funcionarão depois que o repositório for enviado e o workflow for executado com sucesso. Nenhuma publicação é iniciada automaticamente por este projeto.
+Os links funcionarão depois que o GitHub Pages concluir a publicação da branch `main`.
