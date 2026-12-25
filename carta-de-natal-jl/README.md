@@ -1,36 +1,60 @@
-# Uma Carta de Natal — JL
+# Convites de Natal — JL
 
-Site estático em HTML, CSS e JavaScript. Não requer instalação, servidor próprio, banco de dados ou dependências externas.
+Site estático em HTML, CSS e JavaScript, sem dependências externas. O projeto fica na pasta `carta-de-natal-jl/`; o fluxo do GitHub Pages publica o conteúdo dessa pasta sem mover os arquivos. Não há música ou arquivos de áudio neste projeto.
 
-## Convites personalizados
+## Convites
 
-O arquivo `js/config.js` contém os dez convites. Abra o site com um destes parâmetros:
+As dez mensagens completas ficam em `js/config.js`:
 
 | Código | Destinatário |
 | --- | --- |
-| `?carta=01` | Dra. Ingrid |
-| `?carta=02` | Rafaela |
-| `?carta=03` | Luximara |
-| `?carta=04` | Sabrina |
-| `?carta=05` | Eduardo |
-| `?carta=06` | Josilene |
-| `?carta=07` | Emanuel |
-| `?carta=08` | André |
-| `?carta=09` | Lulu |
-| `?carta=10` | Mensagem geral |
+| `01` | Ingrid |
+| `02` | Rafaela |
+| `03` | Luximara |
+| `04` | Sabrina |
+| `05` | Eduardo |
+| `06` | Josilene |
+| `07` | Emanuel |
+| `08` | André |
+| `09` | Lulu |
+| `10` | Mensagem geral |
 
-Sem parâmetro ou com um código inválido, aparece a mensagem geral (10). Os links são, por exemplo, `https://SEU-USUARIO.github.io/SEU-REPOSITORIO/?carta=01` e `https://SEU-USUARIO.github.io/SEU-REPOSITORIO/?carta=10`.
+O mesmo envelope abre a carta selecionada pela query string `?carta=01` até `?carta=10`. Sem parâmetro ou com um código inválido, é exibida a mensagem geral (10).
 
-## Executar localmente
+## Atualizar uma carta
 
-Abra `index.html` no navegador. Para testar os convites, acrescente `?carta=01` até `?carta=10` ao endereço. No VS Code, também é possível usar uma extensão de servidor estático, como Live Server.
+1. Abra `js/config.js` e encontre o objeto com o código desejado (`"01"` a `"10"`).
+2. Edite `destinatario`, `saudacao`, `mensagemPrincipal`, `mensagemFinal` ou `assinatura`, mantendo os textos entre aspas. Use crases para `mensagemPrincipal` se quiser preservar parágrafos e acentos.
+3. Salve e abra localmente o convite correspondente, por exemplo `?carta=01`.
+
+Não altere o formato das chaves nem remova vírgulas entre os campos. A separação de parágrafos em `mensagemPrincipal` é feita por linhas em branco.
+
+## Testar localmente
+
+Abra `index.html` em um navegador ou use um servidor estático na pasta `carta-de-natal-jl/`. Teste os dez parâmetros `?carta=01` até `?carta=10` e confira o console do navegador.
 
 ## Publicar no GitHub Pages
 
-1. Crie manualmente um repositório no GitHub.
-2. Envie o conteúdo desta pasta para a raiz do repositório. O `index.html` precisa ficar na raiz.
-3. No repositório, abra **Settings → Pages**.
-4. Em **Build and deployment**, selecione **Deploy from a branch**, escolha a branch `main` e a pasta `/ (root)`, depois salve.
-5. Após a publicação, use o endereço HTTPS informado pelo GitHub e acrescente `?carta=01` a `?carta=10` para compartilhar cada convite.
+O workflow `../.github/workflows/pages.yml` publica somente a pasta do site e só é executado quando acionado manualmente:
 
-O projeto usa caminhos relativos e recursos locais, compatíveis com GitHub Pages e com acesso por HTTPS.
+1. No repositório, abra **Settings → Pages** e selecione **GitHub Actions** como origem do build.
+2. Envie os arquivos deste projeto para o GitHub quando estiver pronto.
+3. Em **Actions**, execute manualmente o workflow **Publicar site no GitHub Pages**.
+4. Aguarde a conclusão e use o endereço apresentado pelo GitHub Pages.
+
+O endereço esperado para este repositório é `https://joselafaiete2017-cmd.github.io/feliznataljl/`. Cada link de convite é esse endereço seguido do respectivo parâmetro:
+
+| Código | Link |
+| --- | --- |
+| `01` | <https://joselafaiete2017-cmd.github.io/feliznataljl/?carta=01> |
+| `02` | <https://joselafaiete2017-cmd.github.io/feliznataljl/?carta=02> |
+| `03` | <https://joselafaiete2017-cmd.github.io/feliznataljl/?carta=03> |
+| `04` | <https://joselafaiete2017-cmd.github.io/feliznataljl/?carta=04> |
+| `05` | <https://joselafaiete2017-cmd.github.io/feliznataljl/?carta=05> |
+| `06` | <https://joselafaiete2017-cmd.github.io/feliznataljl/?carta=06> |
+| `07` | <https://joselafaiete2017-cmd.github.io/feliznataljl/?carta=07> |
+| `08` | <https://joselafaiete2017-cmd.github.io/feliznataljl/?carta=08> |
+| `09` | <https://joselafaiete2017-cmd.github.io/feliznataljl/?carta=09> |
+| `10` | <https://joselafaiete2017-cmd.github.io/feliznataljl/?carta=10> |
+
+Esses endereços só funcionarão depois que o repositório for enviado e o workflow for executado com sucesso. Nenhuma publicação é iniciada automaticamente por este projeto.

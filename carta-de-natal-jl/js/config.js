@@ -1,7 +1,7 @@
 /* Convites de Natal JL. Selecione um convite em ?carta=01 ... ?carta=10. */
 window.CONVITES = {
   "01": {
-    destinatario: "Dra. Ingrid",
+    destinatario: "Ingrid",
     saudacao: "Querida Ingrid,",
     mensagemPrincipal: `Neste Natal, quero deixar algumas palavras de carinho para você. Sei que sua caminhada não foi feita somente de momentos fáceis. Você enfrentou desafios, passou por lutas e, mesmo diante das dificuldades, encontrou forças para continuar.\n\nQuero que saiba o quanto você é uma pessoa especial e o quanto sua história merece ser valorizada. Que nunca se esqueça de tudo o que já superou e da força que existe dentro de você.\n\nNeste Natal, ao celebrarmos o nascimento de Nosso Senhor Jesus Cristo, peço a Deus que renove sua fé, fortaleça seu coração e ilumine todos os seus caminhos.\n\nQue Nossa Senhora esteja sempre intercedendo por sua vida e que nunca lhe faltem saúde, paz, esperança e motivos para sorrir.`,
     mensagemFinal: "Um santo e abençoado Natal!",
