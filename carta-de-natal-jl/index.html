@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Uma Carta de Natal — JL</title>
+  <meta name="description" content="Uma mensagem especial foi preparada para você.">
+  <meta name="theme-color" content="#07150f">
+
+  <!-- Prévia do link no WhatsApp.
+       Depois de publicar, troque "og-preview.jpg" pelo endereço completo, por exemplo:
+       https://SEU-USUARIO.github.io/carta-de-natal-jl/assets/img/og-preview.jpg -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Uma Carta de Natal — JL">
+  <meta property="og:description" content="Uma mensagem especial foi preparada para você.">
+  <meta property="og:image" content="assets/img/og-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <link rel="icon" type="image/png" href="assets/img/icone.png">
+  <link rel="apple-touch-icon" href="assets/img/icone.png">
+  <link rel="preload" href="assets/img/sinete.webp" as="image">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="luz" aria-hidden="true"></div>
+  <canvas id="particulas" aria-hidden="true"></canvas>
+
+  <!-- ============ 1. ENVELOPE FECHADO ============ -->
+  <main id="cena" class="cena">
+    <div class="envelope-area">
+      <!-- ramos de oliveira atrás do envelope -->
+      <div class="ramos" aria-hidden="true">
+        <img class="ramo r3" src="assets/img/oliveira.svg" alt="">
+        <img class="ramo r4" src="assets/img/oliveira.svg" alt="">
+      </div>
+
+      <div class="envelope">
+        <div class="env-fundo"></div>
+        <div class="env-papel" aria-hidden="true"><span>✝</span><i></i><i></i><i></i></div>
+        <div class="env-frente" aria-hidden="true">
+          <div class="dobra esq"></div><div class="dobra dir"></div><div class="dobra baixo"></div>
+        </div>
+        <div class="env-aba" aria-hidden="true">
+          <div class="face fora"><span></span></div>
+          <div class="face dentro"><span></span></div>
+        </div>
+        <div class="fita f-esq" aria-hidden="true"></div>
+        <div class="fita f-dir" aria-hidden="true"></div>
+
+        <button type="button" id="selo" class="selo" aria-label="Abrir a carta: romper o selo JL">
+          <span class="halo"></span>
+          <span class="clarao"></span>
+          <span class="cera">
+            <span class="metade m-esq"><img src="assets/img/sinete.webp" alt="" draggable="false"></span>
+            <span class="metade m-dir"><img src="assets/img/sinete.webp" alt="" draggable="false"></span>
+            <span class="reflexo"></span>
+          </span>
+        </button>
+      </div>
+
+      <!-- ramos de oliveira à frente, abraçando os cantos -->
+      <img class="ramo r1" src="assets/img/oliveira.svg" alt="" aria-hidden="true">
+      <img class="ramo r2" src="assets/img/oliveira.svg" alt="" aria-hidden="true">
+    </div>
+
+    <div class="convite">
+      <p id="convite-destinatario" class="frase">Uma mensagem especial foi preparada para você.</p>
+      <p class="instrucao">Toque no selo para abrir sua carta.</p>
+    </div>
+  </main>
+
+  <!-- ============ 2. CARTA ABERTA ============ -->
+  <section id="leitura" class="leitura" hidden aria-label="Carta de Natal">
+    <button type="button" id="fechar" class="botao discreto">Fechar a carta</button>
+
+    <div class="folha">
+      <div class="folha-fundo" aria-hidden="true"></div>
+      <img class="canto c1" src="assets/img/oliveira.svg" alt="" aria-hidden="true">
+      <img class="canto c2" src="assets/img/oliveira.svg" alt="" aria-hidden="true">
+      <img class="canto c3" src="assets/img/oliveira.svg" alt="" aria-hidden="true">
+      <img class="canto c4" src="assets/img/oliveira.svg" alt="" aria-hidden="true">
+
+      <article class="conteudo">
+        <svg class="estrela" viewBox="0 0 100 120" aria-hidden="true">
+          <defs><radialGradient id="brilho"><stop offset="0" stop-color="#ffe7a3" stop-opacity=".95"/><stop offset="1" stop-color="#e9b84e" stop-opacity="0"/></radialGradient></defs>
+          <circle class="aura" cx="50" cy="44" r="44" fill="url(#brilho)"/>
+          <path fill="#a97a22" d="M50 4 L54 38 L86 44 L54 50 L50 116 L46 50 L14 44 L46 38Z"/>
+          <path fill="#c99a3c" d="M50 44 L68 26 L55 44 L68 62 L50 49 L32 62 L45 44 L32 26Z"/>
+          <circle cx="50" cy="44" r="4" fill="#fff4cf"/>
+        </svg>
+
+        <h1 id="titulo" tabindex="-1">Uma noite de amor,<br>esperança e fé.</h1>
+
+        <!-- Sagrada Família -->
+        <svg class="familia" viewBox="0 0 320 210" role="img" aria-label="Maria e São José junto ao Menino Jesus na manjedoura">
+          <defs><radialGradient id="luzm"><stop offset="0" stop-color="#f6cf6a" stop-opacity=".85"/><stop offset="1" stop-color="#f6cf6a" stop-opacity="0"/></radialGradient></defs>
+          <ellipse cx="160" cy="150" rx="88" ry="70" fill="url(#luzm)"/>
+          <!-- estábulo -->
+          <g stroke="#6b4a24" stroke-width="3" fill="none" stroke-linecap="round">
+            <path d="M22 72 L160 10 L298 72"/><path d="M38 76 L160 22 L282 76" stroke-width="1.2"/>
+            <path d="M40 68 V192 M280 68 V192"/>
+          </g>
+          <!-- Maria -->
+          <g fill="#4f3a25">
+            <path d="M70 192 C74 165 78 140 90 118 C94 107 98 98 98 90 C98 76 108 68 119 70 C130 72 135 82 133 93 C131 101 125 104 122 108 C130 114 136 126 143 138 L152 143 C154 147 150 150 146 149 L132 145 C132 160 138 176 150 184 L150 192Z"/>
+          </g>
+          <path d="M126 84 C131 88 131 98 123 103 C118 100 117 90 126 84Z" fill="#ead7ae"/>
+          <path d="M112 76 C98 92 108 120 88 160" stroke="#d8bd84" stroke-width="1.3" fill="none"/>
+          <circle cx="118" cy="86" r="24" fill="none" stroke="#b98a2e" stroke-width="1.6"/>
+          <!-- São José -->
+          <g fill="#3f2d1d">
+            <path d="M196 192 C194 160 196 122 204 98 C207 88 205 83 201 76 C194 66 196 50 209 47 C222 44 232 54 230 67 C229 75 224 79 222 83 C238 90 244 112 248 138 C252 160 258 178 262 192Z"/>
+          </g>
+          <path d="M203 58 C198 66 199 74 202 77 C205 86 213 87 214 76 C211 72 210 66 210 60Z" fill="#ead7ae"/>
+          <path d="M201 75 C204 92 215 86 214 74 C209 78 205 78 201 75Z" fill="#6b4a2c"/>
+          <path d="M216 100 C206 118 194 122 180 120" stroke="#3f2d1d" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <path d="M180 192 V70 C180 56 196 56 196 66" stroke="#7a5528" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <circle cx="213" cy="63" r="24" fill="none" stroke="#b98a2e" stroke-width="1.6"/>
+          <!-- Manjedoura e Menino Jesus -->
+          <g stroke="#6b4a24" stroke-width="4" stroke-linecap="round"><path d="M142 192 L176 164 M180 192 L146 164"/></g>
+          <path d="M130 158 H192 L182 176 H140Z" fill="#8a6232"/>
+          <g stroke="#b98a2e" stroke-width="1.5" stroke-linecap="round"><path d="M134 160 l-10-8 M142 158 l-6-10 M156 158 l-2-9 M180 158 l6-10 M188 160 l11-7 M170 158 l4-8"/></g>
+          <path d="M146 157 C152 145 174 147 188 155 C182 162 156 163 146 157Z" fill="#fbf2da" stroke="#a98545" stroke-width="1"/>
+          <circle cx="148" cy="148" r="8" fill="#e8c99a"/>
+          <circle cx="148" cy="148" r="14" fill="none" stroke="#c4922f" stroke-width="1.6"/>
+          <path d="M148 130 V135 M134 137 l4 4 M162 137 l-4 4" stroke="#c4922f" stroke-width="1.3"/>
+          <path d="M20 193 Q160 188 300 193" stroke="#6b4a24" stroke-width="1.5" fill="none"/>
+        </svg>
+
+        <div class="divisor" aria-hidden="true"><span>✝</span></div>
+
+        <div id="saudacao" class="saudacao"></div>
+        <div id="mensagem" class="texto"></div>
+        <div id="final" class="texto final"></div>
+        <div id="assinatura" class="assinatura"></div>
+      </article>
+    </div>
+
+    <div class="partilha">
+      <button type="button" id="compartilhar" class="botao">Compartilhar esta mensagem</button>
+      <div id="alternativas" class="alternativas" hidden>
+        <a id="whatsapp" class="botao discreto" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+        <button type="button" id="copiar" class="botao discreto">Copiar link</button>
+      </div>
+      <p id="aviso" class="aviso" role="status"></p>
+    </div>
+  </section>
+
+  <noscript><p class="sem-js">Ative o JavaScript para abrir sua carta de Natal.</p></noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
